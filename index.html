@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>বাংলাদেশ সমবায় ইউনিয়ন | অফিসিয়াল ওয়েবসাইট</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>BCU</h1>
+                <span>বাংলাদেশ সমবায় ইউনিয়ন</span>
+            </div>
+            <nav id="navbar">
+                <ul>
+                    <li><a href="#" data-i18n="nav_home" class="active">হোম</a></li>
+                    <li><a href="#" data-i18n="nav_about">ইতিহাস</a></li>
+                    <li><a href="#" data-i18n="nav_project">প্রকল্পসমূহ</a></li>
+                    <li><a href="#" data-i18n="nav_news">নিউজ</a></li>
+                    <li><a href="#" data-i18n="nav_download">ডাউনলোড</a></li>
+                    <li><a href="#" data-i18n="nav_member" class="btn-contact">সদস্য আবেদন</a></li>
+                </ul>
+            </nav>
+            <div class="menu-toggle" onclick="toggleMenu()">
+                <i class="fas fa-bars"></i>
+            </div>
+            <div class="lang-switch">
+                <button onclick="toggleLanguage()" id="langBtn">English</button>
+            </div>
+            <!-- <div class="top-bar">
+                <div class="container" style="display: flex; justify-content: flex-end;">
+                    <div id="google_translate_element"></div>
+                </div>
+            </div> -->
+            <!-- <div class="language-box">
+                <div id="google_translate_element"></div>
+            </div>
+
+            <script type="text/javascript">
+            function googleTranslateElementInit() {
+                new google.translate.TranslateElement({
+                    pageLanguage: 'bn', 
+                    includedLanguages: 'en,bn,ar,hi', // এখানে আপনার প্রয়োজনীয় ভাষাগুলো দিন
+                    layout: google.translate.TranslateElement.InlineLayout.SIMPLE,
+                    autoDisplay: false
+                }, 'google_translate_element');
+            }
+            </script>
+            <script type="text/javascript" src="//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script> -->
+        </div>
+    </header>
+    <section class="slider-container">
+        <div class="slider">
+            <div class="slide active">
+                <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=1350&q=80" alt="Slide 1">
+                <div class="slide-content">
+                    <h1>সমবায়ের শক্তি, বাংলাদেশের সমৃদ্ধি</h1>
+                    <p>বাংলাদেশ সমবায় ইউনিয়ন সমবায়ীদের অধিকার আদায়ে অঙ্গীকারবদ্ধ।</p>
+                    <a href="#contact" class="cta-button">যোগদান করুন</a>
+                </div>
+            </div>
+            <div class="slide">
+                <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=1350&q=80" alt="Slide 2">
+                <div class="slide-content">
+                    <h1>নারীর ক্ষমতায়নে সমবায়</h1>
+                    <p>তৃণমূল নারীদের অর্থনৈতিক স্বাবলম্বিতা নিশ্চিত করতে আমাদের বিশেষ উদ্যোগ।</p>
+                    <a href="#" class="cta-button">সফলতার গল্প</a>
+                </div>
+            </div>
+            <div class="slide">
+                <img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=1350&q=80" alt="Slide 3">
+                <div class="slide-content">
+                    <h1>কৃষি ও আধুনিক সমবায়</h1>
+                    <p>আধুনিক প্রযুক্তি ব্যবহারের মাধ্যমে কৃষি উৎপাদন বৃদ্ধিতে আমাদের সহায়তা।</p>
+                    <a href="#" class="cta-button">প্রশিক্ষণ নিন</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="slider-dots">
+            <span class="dot active" onclick="currentSlide(0)"></span>
+            <span class="dot" onclick="currentSlide(1)"></span>
+            <span class="dot" onclick="currentSlide(2)"></span>
+        </div>
+    </section>
+
+    <section id="history" class="history-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>আমাদের গৌরবময় ইতিহাস</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="history-flex">
+                <div class="history-text">
+                    <p>বাংলাদেশ সমবায় ইউনিয়ন একটি দীর্ঘ ঐতিহ্যবাহী প্রতিষ্ঠান যা বাংলাদেশের তৃণমূল পর্যায়ের সমবায়ীদের অধিকার রক্ষায় কাজ করে আসছে। স্বাধীনতার পর থেকে গ্রামীণ অর্থনীতি পুনর্গঠনে এই ইউনিয়নের ভূমিকা অপরিসীম।</p>
+                    <p>সমবায়ের মাধ্যমে আত্মনির্ভরশীল বাংলাদেশ গড়ার লক্ষ্যে আমরা জাতীয় এবং আন্তর্জাতিক পর্যায়ের সমবায় আন্দোলনকে ত্বরান্বিত করছি। আমাদের মূল লক্ষ্য হলো সমবায়ী সদস্যদের অর্থনৈতিক ও সামাজিক সুরক্ষা প্রদান করা।</p>
+                    <ul class="history-list">
+                        <li><i class="fas fa-check-circle"></i> সমবায় মূল্যবোধের প্রসার</li>
+                        <li><i class="fas fa-check-circle"></i> দক্ষ নেতৃত্ব তৈরি</li>
+                        <li><i class="fas fa-check-circle"></i> নীতি নির্ধারণী সহায়তা</li>
+                    </ul>
+                </div>
+                <div class="history-image">
+                    <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=600" alt="Our History">
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="hero">
+        <div class="hero-content">
+            <h1>সমবায়ের মাধ্যমে একটি টেকসই ভবিষ্যৎ গড়ি</h1>
+            <p>অর্থনৈতিক ও সামাজিক প্রবৃদ্ধির জন্য বাংলাদেশের সমবায়ীদের ক্ষমতায়ন করছি।</p>
+            <!-- <h1>Building a Sustainable Future through Cooperation</h1>
+            <p>Empowering cooperatives across Bangladesh for economic and social growth.</p> -->
+            <a href="#" class="cta-button">Discover Our Impact</a>
+        </div>
+    </section>
+    <section class="our-work">
+        <div class="container">
+            <div class="section-title">
+                <h2>Our Work</h2>
+                <div class="underline"></div>
+            </div>
+
+            <div class="work-grid">
+                <div class="work-card">
+                    <div class="card-icon"><i class="fas fa-seedling"></i></div>
+                    <h3>Advocacy</h3>
+                    <p>Representing the cooperative movement at national and international levels to ensure supportive policies.</p>
+                </div>
+
+                <div class="work-card">
+                    <div class="card-icon"><i class="fas fa-graduation-cap"></i></div>
+                    <h3>Training & Education</h3>
+                    <p>Providing essential skills and knowledge to cooperative members and leaders for better management.</p>
+                </div>
+
+                <div class="work-card">
+                    <div class="card-icon"><i class="fas fa-users"></i></div>
+                    <h3>Community Development</h3>
+                    <p>Promoting social inclusion and poverty reduction through collective economic action.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="updates-section container">
+        <div class="notice-board">
+            <h3><i class="fas fa-bullhorn"></i> Notice Board</h3>
+            <ul>
+                <li><a href="#">৩য় বার্ষিক সাধারণ সভার বিজ্ঞপ্তি - ২০২৬</a></li>
+                <li><a href="#">নতুন সমবায় নিবন্ধন প্রক্রিয়া সহজীকরণ নির্দেশিকা</a></li>
+                <li><a href="#">বন্যা দুর্গত সমবায়ীদের জন্য বিশেষ ঋণ সুবিধা</a></li>
+            </ul>
+            <a href="#" class="view-all">View All Notices</a>
+        </div>
+
+        <div class="current-projects">
+            <h3>Current Projects</h3>
+            <div class="project-item">
+                <img src="data:image/jpeg;base64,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" alt="Project">
+                <div>
+                    <h4>Digital Co-op Management</h4>
+                    <p>Implementing digital tracking for all union activities.</p>
+                </div>
+            </div>
+            <div class="project-item">
+                <img src="data:image/jpeg;base64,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" alt="Project">
+                <div>
+                    <h4>Women Empowerment Initiative</h4>
+                    <p>Providing micro-loans to women-led cooperatives.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="success-stories">
+        <div class="container">
+            <div class="section-title">
+                <h2>Success Stories</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="success-grid">
+                <div class="story-card">
+                    <img src="https://images.unsplash.com/photo-1596338084721-76efdd85da3a?auto=format&fit=crop&w=400" alt="Success">
+                    <div class="story-info">
+                        <h4>Pabna Milk Producers</h4>
+                        <p>How a small group increased their income by 40% through collective bargaining.</p>
+                    </div>
+                </div>
+                </div>
+        </div>
+    </section>
+
+    <section class="gallery-section container">
+        <div class="section-title">
+            <h2>Image Gallery</h2>
+            <div class="underline"></div>
+        </div>
+        <div class="gallery-grid">
+            <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&w=300" alt="Field Work">
+            <img src="https://images.unsplash.com/photo-1558444479-c8a51bc7306c?auto=format&fit=crop&w=300" alt="Meeting">
+            <img src="https://images.unsplash.com/photo-1464226184884-fa280b87c399?auto=format&fit=crop&w=300" alt="Agriculture">
+            <img src="https://images.unsplash.com/photo-1517048676732-d65bc937f952?auto=format&fit=crop&w=300" alt="Training">
+        </div>
+    </section>
+    <section class="partners-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>আমাদের সহযোগী প্রতিষ্ঠানসমূহ</h2>
+                <div class="underline"></div>
+            </div>
+            
+            <!-- <div class="logo-slider">
+                <div class="logo-track">
+                    <div class="logo-item"><img src="https://via.placeholder.com/150x80?text=Ministry+1" alt="Partner"></div>
+                    <div class="logo-item"><img src="https://via.placeholder.com/150x80?text=ICA+Global" alt="Partner"></div>
+                    <div class="logo-item"><img src="https://via.placeholder.com/150x80?text=UNDP" alt="Partner"></div>
+                    <div class="logo-item"><img src="https://via.placeholder.com/150x80?text=BARD" alt="Partner"></div>
+                    <div class="logo-item"><img src="https://via.placeholder.com/150x80?text=Co-op+Bank" alt="Partner"></div>
+                    
+                    <div class="logo-item"><img src="https://via.placeholder.com/150x80?text=Ministry+1" alt="Partner"></div>
+                    <div class="logo-item"><img src="https://via.placeholder.com/150x80?text=ICA+Global" alt="Partner"></div>
+                    <div class="logo-item"><img src="https://via.placeholder.com/150x80?text=UNDP" alt="Partner"></div>
+                    <div class="logo-item"><img src="https://via.placeholder.com/150x80?text=BARD" alt="Partner"></div>
+                    <div class="logo-item"><img src="https://via.placeholder.com/150x80?text=Co-op+Bank" alt="Partner"></div>
+                </div>
+            </div> -->
+            <div class="logo-slider">
+                <div class="logo-track">
+                    
+                    <div class="logo-item">
+                        <a href="https://bangladesh.gov.bd" target="_blank">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/8/84/Government_Seal_of_Bangladesh.svg" alt="Govt BD" style="width: 80px; height: auto;">
+                        </a>
+                    </div>
+                    <div class="logo-item">
+                        <a href="https://bangladesh.gov.bd" target="_blank">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/8/84/Government_Seal_of_Bangladesh.svg" alt="Govt BD" style="width: 80px; height: auto;">
+                        </a>
+                    </div>
+                    <div class="logo-item">
+                        <a href="https://bangladesh.gov.bd" target="_blank">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/8/84/Government_Seal_of_Bangladesh.svg" alt="Govt BD" style="width: 80px; height: auto;">
+                        </a>
+                    </div>
+                    <div class="logo-item">
+                        <a href="https://bangladesh.gov.bd" target="_blank">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/8/84/Government_Seal_of_Bangladesh.svg" alt="Govt BD" style="width: 80px; height: auto;">
+                        </a>
+                    </div>
+                    <div class="logo-item">
+                        <a href="https://bangladesh.gov.bd" target="_blank">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/8/84/Government_Seal_of_Bangladesh.svg" alt="Govt BD" style="width: 80px; height: auto;">
+                        </a>
+                    </div>
+                    <div class="logo-item">
+                        <a href="https://bangladesh.gov.bd" target="_blank">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/8/84/Government_Seal_of_Bangladesh.svg" alt="Govt BD" style="width: 80px; height: auto;">
+                        </a>
+                    </div>
+                    <div class="logo-item">
+                        <a href="https://bangladesh.gov.bd" target="_blank">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/8/84/Government_Seal_of_Bangladesh.svg" alt="Govt BD" style="width: 80px; height: auto;">
+                        </a>
+                    </div>
+                    <div class="logo-item">
+                        <a href="https://bangladesh.gov.bd" target="_blank">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/8/84/Government_Seal_of_Bangladesh.svg" alt="Govt BD" style="width: 80px; height: auto;">
+                        </a>
+                    </div>
+                    <div class="logo-item">
+                        <a href="https://bangladesh.gov.bd" target="_blank">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/8/84/Government_Seal_of_Bangladesh.svg" alt="Govt BD" style="width: 80px; height: auto;">
+                        </a>
+                    </div>
+                    <div class="logo-item">
+                        <a href="https://bangladesh.gov.bd" target="_blank">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/8/84/Government_Seal_of_Bangladesh.svg" alt="Govt BD" style="width: 80px; height: auto;">
+                        </a>
+                    </div>
+                    <div class="logo-item">
+                        <a href="https://bangladesh.gov.bd" target="_blank">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/8/84/Government_Seal_of_Bangladesh.svg" alt="Govt BD" style="width: 80px; height: auto;">
+                        </a>
+                    </div>
+                    <div class="logo-item">
+                        <a href="https://bangladesh.gov.bd" target="_blank">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/8/84/Government_Seal_of_Bangladesh.svg" alt="Govt BD" style="width: 80px; height: auto;">
+                        </a>
+                    </div>
+                    <div class="logo-item">
+                        <a href="https://bangladesh.gov.bd" target="_blank">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/8/84/Government_Seal_of_Bangladesh.svg" alt="Govt BD" style="width: 80px; height: auto;">
+                        </a>
+                    </div>
+                    <div class="logo-item">
+                        <a href="https://bangladesh.gov.bd" target="_blank">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/8/84/Government_Seal_of_Bangladesh.svg" alt="Govt BD" style="width: 80px; height: auto;">
+                        </a>
+                    </div>
+                    <div class="logo-item">
+                        <a href="https://bangladesh.gov.bd" target="_blank">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/8/84/Government_Seal_of_Bangladesh.svg" alt="Govt BD" style="width: 80px; height: auto;">
+                        </a>
+                    </div>
+                    <div class="logo-item">
+                        <a href="https://bangladesh.gov.bd" target="_blank">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/8/84/Government_Seal_of_Bangladesh.svg" alt="Govt BD" style="width: 80px; height: auto;">
+                        </a>
+                    </div>
+                    <div class="logo-item">
+                        <a href="https://bangladesh.gov.bd" target="_blank">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/8/84/Government_Seal_of_Bangladesh.svg" alt="Govt BD" style="width: 80px; height: auto;">
+                        </a>
+                    </div>
+                    <div class="logo-item">
+                        <a href="https://bangladesh.gov.bd" target="_blank">
+                            <img src="https://upload.wikimedia.org/wikipedia/commons/8/84/Government_Seal_of_Bangladesh.svg" alt="Govt BD" style="width: 80px; height: auto;">
+                        </a>
+                    </div>
+                    
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <i class="fas fa-users"></i>
+                    <h2 class="counter" data-target="5000">0</h2>
+                    <p>মোট সদস্য</p>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-handshake"></i>
+                    <h2 class="counter" data-target="1200">0</h2>
+                    <p>নিবন্ধিত সমবায় সমিতি</p>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-money-bill-wave"></i>
+                    <h2 class="counter" data-target="850">0</h2>
+                    <p>মোট মূলধন (কোটি টাকা)</p>
+                </div>
+                <div class="stat-item">
+                    <i class="fas fa-award"></i>
+                    <h2 class="counter" data-target="25">0</h2>
+                    <p>জাতীয় পুরস্কার</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="download-section container">
+        <div class="section-title">
+            <h2>Resources & Downloads</h2>
+            <div class="underline"></div>
+        </div>
+        <div class="download-grid">
+            <div class="download-card">
+                <div class="file-icon"><i class="fas fa-file-pdf"></i></div>
+                <div class="file-info">
+                    <h4>সদস্যপদ আবেদন ফরম</h4>
+                    <p>সাইজ: ২.৫ এমবি</p>
+                </div>
+                <a href="#" class="btn-download"><i class="fas fa-download"></i></a>
+            </div>
+            <div class="download-card">
+                <div class="file-icon"><i class="fas fa-file-pdf"></i></div>
+                <div class="file-info">
+                    <h4>বার্ষিক প্রতিবেদন ২০২৪-২৫</h4>
+                    <p>সাইজ: ৫.০ এমবি</p>
+                </div>
+                <a href="#" class="btn-download"><i class="fas fa-download"></i></a>
+            </div>
+            <div class="download-card">
+                <div class="file-icon"><i class="fas fa-file-word"></i></div>
+                <div class="file-info">
+                    <h4>সমবায় আইন ও বিধিমালা</h4>
+                    <p>সাইজ: ১.৮ এমবি</p>
+                </div>
+                <a href="#" class="btn-download"><i class="fas fa-download"></i></a>
+            </div>
+        </div>
+    </section>
+    <section class="cta-band">
+        <div class="container cta-flex">
+            <h2>আমাদের সাথে যোগ দিয়ে সমবায় আন্দোলনকে আরও শক্তিশালী করুন</h2>
+            <a href="#" class="cta-btn-white">আজই সদস্য হোন</a>
+        </div>
+    </section>
+
+    <section class="members-section container">
+        <div class="section-title">
+            <h2>সদস্য সংগঠনসমূহ</h2>
+            <div class="underline"></div>
+        </div>
+        <div class="members-grid">
+            <div class="member-logo">
+                <img src="https://via.placeholder.com/150x80?text=District+Co-op+1" alt="Member">
+                <p>ঢাকা জেলা সমবায় ইউনিয়ন</p>
+            </div>
+            <div class="member-logo">
+                <img src="https://via.placeholder.com/150x80?text=District+Co-op+2" alt="Member">
+                <p>চট্টগ্রাম জেলা সমবায় ইউনিয়ন</p>
+            </div>
+            <div class="member-logo">
+                <img src="https://via.placeholder.com/150x80?text=District+Co-op+3" alt="Member">
+                <p>রাজশাহী জেলা সমবায় ইউনিয়ন</p>
+            </div>
+            <div class="member-logo">
+                <img src="https://via.placeholder.com/150x80?text=District+Co-op+4" alt="Member">
+                <p>খুলনা জেলা সমবায় ইউনিয়ন</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="faq-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>সাধারণ জিজ্ঞাসা (FAQ)</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <button class="faq-question">কিভাবে বাংলাদেশ সমবায় ইউনিয়নের সদস্য হওয়া যায়? <i class="fas fa-chevron-down"></i></button>
+                    <div class="faq-answer">
+                        <p>সদস্য হওয়ার জন্য আমাদের ডাউনলোড সেকশন থেকে আবেদন ফরমটি সংগ্রহ করুন এবং প্রয়োজনীয় কাগজপত্রের সাথে আমাদের প্রধান কার্যালয়ে জমা দিন।</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">সমবায় নিবন্ধনের জন্য প্রয়োজনীয় ফি কত? <i class="fas fa-chevron-down"></i></button>
+                    <div class="faq-answer">
+                        <p>সমবায় নিবন্ধনের ফি আপনার সমবায়ের ধরন এবং সদস্য সংখ্যার উপর নির্ভর করে। বিস্তারিত জানতে আমাদের 'সমবায় বিধিমালা' ফাইলটি ডাউনলোড করুন।</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">প্রশিক্ষণ কর্মসূচিতে অংশগ্রহণের নিয়ম কি? <i class="fas fa-chevron-down"></i></button>
+                    <div class="faq-answer">
+                        <p>আমরা পর্যায়ক্রমে জেলা ভিত্তিক ট্রেনিং দিয়ে থাকি। পরবর্তী ট্রেনিং শিডিউলের জন্য আমাদের নোটিশ বোর্ডে লক্ষ্য রাখুন।</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>যোগাযোগ করুন</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <div class="info-box">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4>ঠিকানা</h4>
+                            <p>৯/ডি, মতিঝিল বাণিজ্যিক এলাকা, ঢাকা-১০০০, বাংলাদেশ।</p>
+                        </div>
+                    </div>
+                    <div class="info-box">
+                        <i class="fas fa-phone-alt"></i>
+                        <div>
+                            <h4>ফোন</h4>
+                            <p>+৮৮০ ২-৯৫৫৫৫৫৫</p>
+                        </div>
+                    </div>
+                    <div class="info-box">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>ইমেইল</h4>
+                            <p>info@bcu.org.bd</p>
+                        </div>
+                    </div>
+                    <div class="map-placeholder">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14609.117267156947!2d90.4125!3d23.7289!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3755b850931165a3%3A0x67341851e4428173!2sMotijheel%2C%20Dhaka!5e0!3m2!1sen!2sbd!4v1705700000000" width="100%" height="200" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+
+                <div class="contact-form">
+                    <form id="bcu-contact-form">
+                        <div class="form-group">
+                            <input type="text" placeholder="আপনার নাম" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="আপনার ইমেইল" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" placeholder="বিষয়">
+                        </div>
+                        <div class="form-group">
+                            <textarea rows="5" placeholder="আপনার বার্তা লিখুন..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn-submit">বার্তা পাঠান</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Bangladesh Co-operative Union. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
